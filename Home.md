@@ -1,16 +1,21 @@
-Welcome to the RPC wiki!
+# Welcome to the RPC wiki!
 
-Instruction to install and run a quick example
+##   Instruction to install and run a quick example
+## Prerequisites
+To run a demo please install : ___java7___, ___maven___ and ___git___
 
-1. git clone https://github.com/aalbatross/RPC.git
-2. cd RPC
-3. mvn clean install -DskipTests
-4. cd example
-5. open 2 separate terminal with same directory
- a. start AppTCPServer 
-    mvn exec:java -Dexec.mainClass="com.albatross.rpc.example.AppTCPServer"
- b. start AppTCPClient
-    mvn exec:java -Dexec.mainClass="com.albatross.rpc.example.AppTCPClient"
+Steps to run a quick demo:
+
+1. git clone https://github.com/aalbatross/RPC.git <br>
+2. cd RPC <br>
+3. mvn clean install -DskipTests <br>
+4. cd example <br>
+5. open 2 separate terminal with same directory<br>
+     a. start AppTCPServer <br>
+        mvn exec:java -Dexec.mainClass="com.albatross.rpc.example.AppTCPServer"<br>
+     b. start AppTCPClient<br>
+        mvn exec:java -Dexec.mainClass="com.albatross.rpc.example.AppTCPClient"
+
 
 
 
